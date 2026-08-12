@@ -1,0 +1,6 @@
+ModuleID,Parameter,Value
+M001,rst_n,AssertReset;ReleaseReset;RANDOM
+M001,mem_en,1'b0;1'b1;RANDOM
+M001,mem_we,1'b0;1'b1;RANDOM
+M001,mem_addr,10'h000;10'h3FF;10'h200;10'h001;10'h2AA;10'h155;RANDOM
+M001,mem_wdata,32'h0000;32'hFFFF;32'h8000;32'h0001;32'hAAAA;32'h5555;RANDOM

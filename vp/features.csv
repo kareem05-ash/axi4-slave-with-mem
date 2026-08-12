@@ -1,0 +1,6 @@
+ID,ModuleID,Feature,Description,VerificationGoal
+F001,M001,Reset,Active-low synch reset,Verify mem_rdata = '0 synchronously
+F002,M001,Access,Access type,Verify memory is word-addressable (32-bit)
+F003,M001,Depth,Memory depth is 1024 locations,Verify memory can write/read in/from different 1024 locations only
+F004,M001,Mem Enable,Memory enable signal,Verify memory block is off if mem_en is deasserted
+F005,M001,Write Enable,Memory wrtie enable signal,Verify memory perform write operation if mem_we is asserted while perform read if deasserted
