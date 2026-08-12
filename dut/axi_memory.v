@@ -23,11 +23,13 @@ module axi4_memory #(
     always @(posedge clk) begin
         if (!rst_n)
             mem_rdata <= 0;
-        else if (!mem_en) begin
+        // else if (!mem_en) begin      // Bug
+        else if (mem_en) begin          // Fix
             if (mem_we)
                 memory[mem_addr] <= mem_wdata;
-             else 
-               mem_rdata <= memory[mem_addr] & 'hF0 ;
+            else 
+                // mem_rdata <= memory[mem_addr] & 'hF0;    // Bug
+                mem_rdata <= memory[mem_addr];              // Fix
         end
     end
     
